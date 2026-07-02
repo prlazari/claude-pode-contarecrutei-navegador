@@ -1,5 +1,9 @@
 # Rotina Claude Code — Enriquecimento de Leads no Ploomes
 
+> Este repositório também contém a skill `demo-distribuicao`
+> (`.claude/skills/demo-distribuicao`), que distribui demos do calendário
+> RECRUTEI entre os closers. Ver `.claude/skills/demo-distribuicao/SKILL.md`.
+
 Preenche campos de qualificação de empresas no CRM **Ploomes** combinando
 **pesquisa web** (conduzida pelo Claude Code) com dados determinísticos
 (**BrasilAPI**, CSV local de clientes) e grava **telemetria** no Supabase
